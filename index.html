@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BLACKCORE AI — Sua empresa, ampliada pelo poder oculto da IA.</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">B</div>
+        <div class="titles">
+          <h1>BLACKCORE AI</h1>
+          <p class="tag">Sua empresa, ampliada pelo poder oculto da IA.</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#home">Início</a>
+        <a href="#services">Serviços</a>
+        <a href="#contact">Contato</a>
+      </nav>
+
+      <button class="cta" onclick="scrollToSection('contact')">Contrate uma consultoria</button>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <h2>Domine o invisível.<br>
+            <span class="accent">Amplie sua empresa com IA</span>
+          </h2>
+          <p class="lead">Soluções de inteligência artificial sob medida para empresas que querem transformar dados em vantagem competitiva — de chatbots avançados a automações complexas.</p>
+          <div class="hero-buttons">
+            <button onclick="scrollToSection('contact')" class="btn-primary">Contrate uma consultoria</button>
+            <button onclick="scrollToSection('services')" class="btn-outline">Nossos serviços</button>
+          </div>
+
+          <div class="focus">Foco: Consultoria em IA • Chatbots • Automação • Integração IA + Marketing</div>
+        </div>
+
+        <div class="hero-art">
+          <div class="core">
+            <div class="core-glow"></div>
+            <div class="core-b">B</div>
+          </div>
+          <p class="core-caption">BlackCore Core — Núcleo de Inteligência</p>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services" class="services">
+        <h3>Serviços</h3>
+        <div class="grid">
+          <article class="card">
+            <h4>Consultoria em IA</h4>
+            <p>Estratégia, provas de conceito (PoC) e roadmap para adoção de IA.</p>
+            <a class="card-link" href="#contact">Quero esse serviço</a>
+          </article>
+
+          <article class="card">
+            <h4>Chatbots & Assistentes</h4>
+            <p>Chatbots especializados integrados ao seu CRM e canais de atendimento.</p>
+            <a class="card-link" href="#contact">Quero esse serviço</a>
+          </article>
+
+          <article class="card">
+            <h4>Automação de Processos</h4>
+            <p>Automatize relatórios, fluxos repetitivos e decisões com pipelines inteligentes.</p>
+            <a class="card-link" href="#contact">Quero esse serviço</a>
+          </article>
+
+          <article class="card">
+            <h4>Conteúdo Gerado por IA</h4>
+            <p>Roteiros, vídeos e imagens gerados para escalar marketing e treinamento.</p>
+            <a class="card-link" href="#contact">Quero esse serviço</a>
+          </article>
+
+          <article class="card">
+            <h4>Integração IA + Marketing</h4>
+            <p>Campanhas otimizadas com segmentação dinâmica e criativos automatizados.</p>
+            <a class="card-link" href="#contact">Quero esse serviço</a>
+          </article>
+
+          <article class="card">
+            <h4>Treinamentos & Workshops</h4>
+            <p>Capacitação prática para times aplicarem IA no dia a dia.</p>
+            <a class="card-link" href="#contact">Quero esse serviço</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="contact">
+        <div class="contact-left">
+          <h3>Contato</h3>
+          <p class="subtitle">Interessado em um projeto? Vamos conversar.</p>
+          <p>Email: <a href="mailto:kallbs1tes.@gmail.com">kallbs1tes.@gmail.com</a></p>
+          <p>WhatsApp: <span class="muted">+55 (xx) xxxxx-xxxx</span></p>
+          <p class="muted">Atendemos empresas em todo o Brasil — trabalho remoto e projetos on-site por demanda.</p>
+        </div>
+
+        <div class="contact-right">
+          <form id="contactForm" class="form" onsubmit="sendMail(event)">
+            <input type="text" id="name" placeholder="Nome" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="text" id="company" placeholder="Empresa (opcional)">
+            <textarea id="message" placeholder="Descreva seu projeto / demanda" rows="5" required></textarea>
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Enviar</button>
+              <a class="btn-outline" id="mailtoFallback" href="mailto:kallbs1tes.@gmail.com">Enviar por email</a>
+            </div>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>© <span id="year"></span> BLACKCORE AI — Todos os direitos reservados.</div>
+      <div class="made">Feito com ☠️ pela BlackCore</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
